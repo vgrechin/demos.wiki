@@ -1,1 +1,1 @@
-# PyCircle: PyQt4 binding demonstrator
+## PyCircle - PyQt4 binding demonstrator
