@@ -1,3 +1,3 @@
 ### Demonstrations:
 
-* **pycircle** - PyQt4 binding demonstrator
+* **[pycircle](https://github.com/vgrechin/demos/wiki/PyCircle)** - PyQt4 binding demonstrator
